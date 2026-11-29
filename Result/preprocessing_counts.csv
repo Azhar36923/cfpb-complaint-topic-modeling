@@ -1,0 +1,12 @@
+"measure","value"
+"Original Excel rows",7191
+"Original Excel columns",16
+"Banking rows containing text",1827
+"Documents after duplicate removal",1827
+"Empty documents after token cleaning",1
+"Clean matrix document rows",1826
+"Clean matrix token columns",8777
+"Empty documents after frequency filtering",0
+"Final modeling matrix document rows",1826
+"Final modeling matrix token columns",3280
+"Final modeling matrix total token occurrences",225288

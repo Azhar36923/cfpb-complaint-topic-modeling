@@ -1,0 +1,13 @@
+"measure","value"
+"Imported spreadsheet records",7191
+"Checking or savings account records",7191
+"Checking account sub-product records",6575
+"Savings account sub-product records",616
+"Selected product records missing narrative",5364
+"Selected product records with narrative",1827
+"Repeated IDs among narratives",0
+"Repeated trimmed narratives",0
+"Narratives after duplicate removal",1827
+"Empty documents after preprocessing",1
+"Final model documents",1826
+"Final model token features",3280
